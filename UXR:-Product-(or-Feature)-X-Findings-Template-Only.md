@@ -61,4 +61,12 @@ Quantitative, Qualitative
 * Thank you note
 
 # Results
+## Session Data
+## Session Notes
+## Insights
+### Quotes
+### Storyboard
+### Screenshots of issues
+### Statistics
+
 # Next Steps
